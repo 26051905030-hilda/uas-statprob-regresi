@@ -1,0 +1,1 @@
+Letakkan data_bersih.csv di folder ini (unduh dari panel berkas Google Colab).
