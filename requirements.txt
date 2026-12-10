@@ -1,9 +1,0 @@
-# GANTI baris di bawah dengan versi sebenarnya dari Google Colab.
-# Cara: jalankan sel berikut di Colab lalu salin hasilnya ke sini:
-#   import pandas, numpy, statsmodels, matplotlib, sys
-#   print(sys.version)
-#   for m in (pandas, numpy, statsmodels, matplotlib): print(f"{m.__name__}=={m.__version__}")
-pandas
-numpy
-statsmodels
-matplotlib
